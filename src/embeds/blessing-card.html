@@ -61,6 +61,11 @@
 .hb-who .hb-ic{width:52px;height:52px}.hb-who .hb-ic svg{width:28px;height:28px}
 .hb-back{display:inline-flex;align-items:center;gap:6px;margin-top:18px;background:none;border:0;color:var(--hb-dim);font-size:14px;padding:6px 0;text-decoration:underline;text-underline-offset:4px}
 .hb-back:hover{color:var(--hb-ink)}
+.hb-own{margin-top:12px;min-height:52px;width:100%;border-style:dashed}
+.hb-ta{display:block;width:100%;box-sizing:border-box;min-height:104px;padding:12px 14px;border:1.5px solid var(--hb-line);border-radius:14px;background:var(--hb-paper);color:var(--hb-ink);font:inherit;font-size:16px;line-height:1.7;resize:vertical}
+.hb-ta:focus{outline:2px solid var(--hb-green);outline-offset:1px;border-color:var(--hb-green)}
+.hb-count{margin:6px 2px 14px;text-align:right;font-size:12.5px;color:var(--hb-dim)}
+.hb-btn[disabled]{opacity:.5;cursor:not-allowed;box-shadow:none}
 /* 禮物（單色：教會綠＋白絲帶） */
 .hb-gifts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0 6px}
 .hb-gift{background:none;border:0;padding:14px 0 0;display:flex;flex-direction:column;align-items:center;gap:10px;color:var(--hb-dim);font-size:14px}
@@ -206,7 +211,8 @@
     chat:'<path d="M20 11.500a7.500 7.500 0 0 1-11 6.600L4 19.500l1.400-4.300A7.500 7.500 0 1 1 20 11.500z"/>',
     gift:'<rect x="4" y="9" width="16" height="11" rx="1.500"/><path d="M3 9h18M12 9v11"/><path d="M12 9S9 8.500 8.500 6.500 10 4 12 9zm0 0s3-.5 3.500-2.500S14 4 12 9z"/>',
     copy:'<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/>',
-    check:'<path d="M5 12.500l4.500 4.500L19 7.500"/>'
+    check:'<path d="M5 12.500l4.500 4.500L19 7.500"/>',
+    pen:'<path d="M4 20l1-4L16.500 4.500a2.100 2.100 0 0 1 3 3L8 19l-4 1z"/><path d="M14.500 6.500l3 3"/>'
   };
   function ico(n,s){s=s||24;return '<svg viewBox="0 0 24 24" width="'+s+'" height="'+s+'" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+P[n]+'</svg>'}
 
@@ -304,7 +310,26 @@
     w.appendChild(el("p","sub","選一個，不用說得很清楚，神都知道。"));
     var g=el("div","hb-list");
     SITU.forEach(function(s){var b=opt(s,s.name);b.onclick=function(){st.situ=s;go(2)};g.appendChild(b)});
-    w.appendChild(g);w.appendChild(back(0));show(w,1);
+    w.appendChild(g);
+    var own=el("button","hb-btn ghost hb-own",ico("pen",20)+'<span>都不太像？我想自己寫</span>');own.type="button";own.onclick=function(){stepOwn()};
+    w.appendChild(own);
+    w.appendChild(back(0));show(w,1);
+  }
+  function stepOwn(){
+    var w=el("div");
+    w.appendChild(el("h2",null,"最近發生什麼事了？"));
+    w.appendChild(el("p","sub","用你自己的話寫就好。只有你看得到，不會被送出，也不會被儲存。"));
+    var ta=document.createElement("textarea");ta.className="hb-ta";ta.maxLength=80;ta.rows=3;
+    ta.setAttribute("aria-label","最近發生的事");ta.placeholder="例如：最近工作壓力很大，常常睡不好…";
+    if(st.situ&&st.situ.custom)ta.value=st.situ.text;
+    var cnt=el("p","hb-count");
+    var next=el("button","hb-btn line",'<span>下一步</span>');next.type="button";
+    function upd(){cnt.textContent=ta.value.length+" / 80";next.disabled=ta.value.trim().length===0}
+    ta.oninput=upd;upd();
+    next.onclick=function(){var t=ta.value.trim();if(!t)return;st.situ={custom:true,text:t};go(2)};
+    w.appendChild(ta);w.appendChild(cnt);w.appendChild(next);
+    w.appendChild(back(1));
+    show(w,1);
   }
   function stepWho(){
     var w=el("div");
@@ -339,13 +364,15 @@
     card.innerHTML=
       '<span class="hb-tag">給你的恩典祝福</span>'+
       '<p class="hb-hi">親愛的'+t+'，</p>'+
-      '<p class="hb-bridge">'+st.situ.line+'</p>'+
+      '<p class="hb-bridge"></p>'+
       '<p class="hb-label">'+ico("heart",16)+'給你的話</p>'+
       '<div class="hb-msgs">'+c.m.split("\n").map(function(p){return '<p class="hb-msg">'+p+'</p>'}).join("")+'</div>'+
       '<p class="hb-label">'+ico("book",16)+'今天的經文</p>'+
       '<blockquote class="hb-verse"><p class="hb-vt">'+c.v+'</p>'+
       '<span class="hb-ref">'+c.r+' <small>和合本</small></span></blockquote>'+
       '<p class="hb-bless"><b>最後，帶著這段祝福離開</b>'+CLOSE.v+'（'+CLOSE.r+'）</p>';
+    var bridge=st.situ.custom?"你說：「"+st.situ.text+"」。神都聽見了，祂也放在心上。":st.situ.line;
+    card.querySelector(".hb-bridge").textContent=bridge;
     w.appendChild(card);
     var a=el("div","hb-actions");
     var line=el("a","hb-btn line",ico("chat",20)+'<span>加入 LINE@，領取更多感恩的祝福</span>');
@@ -355,7 +382,7 @@
     var copyHtml=ico("copy",20)+'<span>複製這段祝福</span>';
     var copy=el("button","hb-btn ghost sm",copyHtml);copy.type="button";
     copy.onclick=function(){
-      var txt="親愛的"+t+"，\n"+st.situ.line+"\n\n"+c.m+"\n\n「"+c.v+"」\n—— "+c.r+"（和合本）\n\n來自台中希望教會 "+SITE_URL;
+      var txt="親愛的"+t+"，\n"+bridge+"\n\n"+c.m+"\n\n「"+c.v+"」\n—— "+c.r+"（和合本）\n\n來自台中希望教會 "+SITE_URL;
       function ok(){copy.innerHTML=ico("check",20)+'<span>已複製</span>';setTimeout(function(){copy.innerHTML=copyHtml},1800)}
       function fb(){var ta=document.createElement("textarea");ta.value=txt;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy");ok()}catch(e){copy.innerHTML='<span>請長按卡片複製</span>'}document.body.removeChild(ta)}
       if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(ok,fb)}else fb();
