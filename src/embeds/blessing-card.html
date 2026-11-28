@@ -104,6 +104,8 @@
 .hb-vt{margin:0;font-family:var(--hb-serif);font-weight:600;font-size:clamp(19px,5vw,22px);line-height:1.85;text-wrap:pretty}
 .hb-ref{display:inline-flex;align-items:center;gap:8px;margin:14px 0 0;padding:6px 14px;border-radius:99px;background:var(--hb-green-d);color:#fff;font-size:14px;font-weight:500;letter-spacing:.06em}
 .hb-ref small{font-size:12px;opacity:.85}
+.hb-care{margin:18px 0 0;padding:10px 14px;border-radius:12px;background:rgba(122,188,50,.14);color:var(--hb-ink);font-size:14px;line-height:1.7}
+.hb-care b{color:var(--hb-green-d)}
 .hb-bless{margin:26px 0 0;padding-top:14px;border-top:1.5px dashed var(--hb-line);font-size:14px;color:var(--hb-dim)}
 .hb-bless b{display:block;font-family:var(--hb-serif);color:var(--hb-ink);font-size:15px;margin-bottom:2px}
 .hb-actions{display:grid;gap:10px;margin-top:20px}
@@ -370,6 +372,7 @@
       '<p class="hb-label">'+ico("book",16)+'今天的經文</p>'+
       '<blockquote class="hb-verse"><p class="hb-vt">'+c.v+'</p>'+
       '<span class="hb-ref">'+c.r+' <small>和合本</small></span></blockquote>'+
+      (st.situ.custom?'<p class="hb-care"><b>需要有人陪的時候</b><br>歡迎打電話給希望教會：(04) 2265-1572（週一至週五 09:00–17:30）</p>':'')+
       '<p class="hb-bless"><b>最後，帶著這段祝福離開</b>'+CLOSE.v+'（'+CLOSE.r+'）</p>';
     var bridge=st.situ.custom?"你說：「"+st.situ.text+"」。神都聽見了，祂也放在心上。":st.situ.line;
     card.querySelector(".hb-bridge").textContent=bridge;
