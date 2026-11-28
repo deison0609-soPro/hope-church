@@ -1,0 +1,14 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+// 恩典祝福卡：整份嵌入碼放在 src/embeds/blessing-card.html，之後要改 LINE@ 連結或文字，改那個檔就好
+import blessingHtml from '../embeds/blessing-card.html?raw';
+---
+<BaseLayout
+  title="恩典祝福卡"
+  description="回答三個小問題，打開神為你預備的禮物。"
+  noindex={true}
+>
+  <section class="py-6 md:py-10 bg-white">
+    <Fragment set:html={blessingHtml} />
+  </section>
+</BaseLayout>
