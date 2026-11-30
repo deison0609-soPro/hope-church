@@ -365,6 +365,29 @@ function formatDate(dateStr: string) {
     background: linear-gradient(to bottom, rgba(0,0,0,0.6), rgba(0,0,0,0));
     pointer-events: none;
   }
+  .news-content .recap-cta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.9rem;
+    margin: 2rem 0 1rem;
+  }
+  .news-content .recap-cta a {
+    display: inline-block;
+    min-width: 12rem;
+    padding: 0.85rem 1.75rem;
+    border-radius: 9999px;
+    font-size: 1.05rem;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    transition: transform 0.15s, background 0.15s;
+  }
+  .news-content .recap-cta a:hover { transform: translateY(-2px); }
+  .news-content .recap-cta .recap-cta-line { background: #06C755; color: #fff; }
+  .news-content .recap-cta .recap-cta-line:hover { background: #05a847; color: #fff; }
+  .news-content .recap-cta .recap-cta-card { background: #5BA826; color: #fff; }
+  .news-content .recap-cta .recap-cta-card:hover { background: #3D7318; color: #fff; }
   #recap-lightbox {
     position: fixed;
     inset: 0;

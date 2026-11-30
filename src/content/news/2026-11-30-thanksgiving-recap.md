@@ -246,4 +246,9 @@ cover: /images/news/thanksgiving-recap-2026/cover.jpg
 
 謝謝文泰、凱萱兩位主持人；謝謝政億小組、聖閔小組、主豪小組、柯哥小組、德松哥與士倚小組帶來精彩的節目；謝謝周靜君姊妹分享見證，謝謝志仁牧師的短講；也謝謝所有預備餐點、場地、音樂、報到和幕後的同工。
 
-感恩的心不要結束。想一起認識神、認識更多朋友，歡迎[加入小組](/pastor/groups)，我們下次再相聚！
+感恩的心不要結束。想收到教會的最新消息和活動邀請，歡迎加入 LINE@；也可以回到首頁，抽一張專屬於你的恩典祝福卡。
+
+<div class="recap-cta">
+<a href="https://line.me/R/ti/p/@hth9320v" class="recap-cta-line" target="_blank" rel="noopener">加入 LINE@</a>
+<a href="/blessing" class="recap-cta-card">回首頁・抽恩典祝福卡</a>
+</div>
