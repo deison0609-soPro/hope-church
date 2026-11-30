@@ -98,6 +98,7 @@
 .hb-msgs{margin:0 0 20px}
 .hb-msg{margin:0 0 .75em;font-size:17px;line-height:1.95}
 .hb-msg:last-child{margin-bottom:0}
+.hb-tip{margin:0 0 20px;padding:12px 14px;border-radius:14px;background:#fff6d6;border:1px dashed var(--hb-line);font-size:15.5px;line-height:1.85}
 .hb-verse{position:relative;margin:0;padding:34px 18px 16px;border-radius:16px;background:linear-gradient(180deg,#fff3c6,#ffe9a6);border:1.5px solid var(--hb-line)}
 .hb-verse::before{content:"“";position:absolute;left:14px;top:-4px;font-family:var(--hb-serif);font-weight:700;font-size:72px;line-height:1;color:var(--hb-amber)}
 .hb-verse::after{content:"”";position:absolute;right:14px;bottom:-34px;font-family:var(--hb-serif);font-weight:700;font-size:72px;line-height:1;color:rgba(232,163,23,.45)}
@@ -229,13 +230,20 @@
     {id:"alone", ic:"candle",  name:"覺得孤單"}
   ];
   var SITU = [
-    {ic:"work",    name:"工作或課業", line:"工作與學業上的事，神都看在眼裡。"},
-    {ic:"home",    name:"家裡的事",   line:"家裡的大小事，祂也放在心上。"},
-    {ic:"users",   name:"感情或人際", line:"人與人之間的事，祂最了解你心裡的感受。"},
-    {ic:"pulse",   name:"身體或健康", line:"你的身體與健康，祂很在意。"},
-    {ic:"coin",    name:"金錢或生活", line:"生活裡的需要，祂一樣一樣都知道。"},
-    {ic:"sunrise", name:"對未來沒把握", line:"你對未來的不確定，祂已經走在你前面。"},
-    {ic:"coffee",  name:"沒什麼特別的事", line:"沒有特別的事也很好，祂單純想祝福你。"}
+    {ic:"work",    name:"工作或課業", line:"工作與學業上的事，神都看在眼裡。",
+      tip:"工作和課業常讓人覺得，要一直表現得好，才有價值。但你的價值，從來不是靠成績或績效換來的，而是因為你是神所愛的孩子。盡力就好，剩下的交給祂。"},
+    {ic:"home",    name:"家裡的事",   line:"家裡的大小事，祂也放在心上。",
+      tip:"家人之間，最需要耐心，也最容易累。你不用一次把所有關係都修好，先從一句關心、一個禱告開始。神最懂一個家的重量，祂願意和你一起照顧這個家。"},
+    {ic:"users",   name:"感情或人際", line:"人與人之間的事，祂最了解你心裡的感受。",
+      tip:"感情和人際，是最容易受傷的地方，也是最需要智慧的地方。你不用急著證明誰對誰錯，先把心裡的感受告訴神。祂會給你勇氣，也會給你合適的話。"},
+    {ic:"pulse",   name:"身體或健康", line:"你的身體與健康，祂很在意。",
+      tip:"身體不舒服的時候，心也會跟著累。請好好看醫生、好好休息，這也是在照顧神交給你的身體。需要有人為你禱告的時候，教會的家人都很樂意。"},
+    {ic:"coin",    name:"金錢或生活", line:"生活裡的需要，祂一樣一樣都知道。",
+      tip:"錢不夠用的時候，壓力真的很大，不用硬撐著不說。神知道你的需要，也看見你的努力。先做好眼前能做的事，同時相信，祂會在你需要的時候預備。"},
+    {ic:"sunrise", name:"對未來沒把握", line:"你對未來的不確定，祂已經走在你前面。",
+      tip:"對未來沒把握，是因為你很在乎。不用今天就把一切想清楚。先問問神的心意，再走出下一步。路是一步一步走出來的，祂會一直帶著你。"},
+    {ic:"coffee",  name:"沒什麼特別的事", line:"沒有特別的事也很好，祂單純想祝福你。",
+      tip:"沒有特別的事發生，也是一種平安，很值得好好珍惜。今天不用做什麼，只要知道你被愛著，這就夠了。"}
   ];
   var WHO = [
     {ic:"male",   name:"男生", t:"弟兄"},
@@ -285,25 +293,66 @@
       {v:"我就常與你們同在，直到世界的末了。",r:"馬太福音 28:20",m:"耶穌說，祂會永遠與我們同在，這是祂親口的應許，一個字也不會落空。\n今天的你，也許覺得有點孤單，但請你記得：祂在，我們也在。你不是一個人，你有一個大家庭，永遠為你留一個位子。"}
     ]
   };
-  // 結尾祝福：每次抽卡隨機出現一則（牧師師母 11/30 指定，不要每次一樣）
-  var CLOSES = [
+  /* 結尾祝福（和合本）：先看心情，約 65% 抽「配合心情」的，35% 抽「通用」的；
+     不會和上面的主經文重複，也不會連兩次抽到同一節 */
+  var CLOSE_ANY = [
     {v:"願耶和華賜福給你，保護你。願耶和華使他的臉光照你，賜恩給你。願耶和華向你仰臉，賜你平安。",r:"民數記 6:24-26"},
-    {v:"耶和華要保護你，免受一切的災害；他要保護你的性命。你出你入，耶和華要保護你，從今時直到永遠。",r:"詩篇 121:7-8"},
     {v:"但願使人有盼望的神，因信將諸般的喜樂、平安充滿你們的心，使你們藉著聖靈的能力大有盼望。",r:"羅馬書 15:13"},
-    {v:"神所賜出人意外的平安，要在基督耶穌裡保守你們的心懷意念。",r:"腓立比書 4:7"},
-    {v:"我豈沒有吩咐你嗎？你當剛強壯膽！不要懼怕，也不要驚惶；因為你無論往哪裡去，耶和華你的神必與你同在。",r:"約書亞記 1:9"},
-    {v:"耶和華說：我知道我向你們所懷的意念是賜平安的意念，不是降災禍的意念，要叫你們末後有指望。",r:"耶利米書 29:11"},
-    {v:"我一生一世必有恩惠慈愛隨著我；我且要住在耶和華的殿中，直到永遠。",r:"詩篇 23:6"},
-    {v:"願賜平安的主隨時隨事親自賜給你們平安。願主與你們眾人同在。",r:"帖撒羅尼迦後書 3:16"},
-    {v:"我留下平安給你們；我將我的平安賜給你們。我所賜的，不像世人所賜的。你們心裡不要憂愁，也不要膽怯。",r:"約翰福音 14:27"},
-    {v:"願主耶穌基督的恩惠、神的慈愛、聖靈的感動，常與你們眾人同在！",r:"哥林多後書 13:13"}
+    {v:"願主耶穌基督的恩惠、神的慈愛、聖靈的感動，常和你們眾人同在！",r:"哥林多後書 13:13"},
+    {v:"耶和華要保護你，免受一切的災害；他要保護你的性命。你出你入，耶和華要保護你，從今時直到永遠。",r:"詩篇 121:7-8"},
+    {v:"我的神必照他榮耀的富足，在基督耶穌裡，使你們一切所需用的都充足。",r:"腓立比書 4:19"}
   ];
-  var lastClose=-1;
-  function pickClose(verseRef){
-    var i,tries=0;
-    do{i=Math.floor(Math.random()*CLOSES.length);tries++}
-    while((i===lastClose||CLOSES[i].r===verseRef)&&tries<30);
-    lastClose=i;return CLOSES[i];
+  var CLOSE_MOOD = {
+    joy:[
+      {v:"你必將生命的道路指示我。在你面前有滿足的喜樂；在你右手中有永遠的福樂。",r:"詩篇 16:11"},
+      {v:"因靠耶和華而得的喜樂是你們的力量。",r:"尼希米記 8:10"},
+      {v:"我將這些事告訴你們，是要叫我的喜樂存在你們心中，並叫你們的喜樂可以滿足。",r:"約翰福音 15:11"}
+    ],
+    calm:[
+      {v:"願賜平安的主隨時隨事親自賜給你們平安。願主常與你們同在！",r:"帖撒羅尼迦後書 3:16"},
+      {v:"耶和華必賜力量給他的百姓，耶和華必賜平安的福給他的百姓。",r:"詩篇 29:11"},
+      {v:"又要叫基督的平安在你們心裡作主；你們也為此蒙召，歸為一體，且要存感謝的心。",r:"歌羅西書 3:15"}
+    ],
+    thanks:[
+      {v:"當稱謝進入他的門；當讚美進入他的院。當感謝他，稱頌他的名。因為耶和華本為善；他的慈愛存到永遠；他的信實直到萬代。",r:"詩篇 100:4-5"},
+      {v:"各樣美善的恩賜和各樣全備的賞賜都是從上頭來的，從眾光之父那裡降下來的。",r:"雅各書 1:17"},
+      {v:"我的神必照他榮耀的富足，在基督耶穌裡，使你們一切所需用的都充足。",r:"腓立比書 4:19"}
+    ],
+    tired:[
+      {v:"我心裡柔和謙卑，你們當負我的軛，學我的樣式，這樣，你們心裡就必得享安息。因為我的軛是容易的，我的擔子是輕省的。",r:"馬太福音 11:29-30"},
+      {v:"惟有耶和華所親愛的，必叫他安然睡覺。",r:"詩篇 127:2"},
+      {v:"耶和華說：我必親自同去，使你得安息。",r:"出埃及記 33:14"}
+    ],
+    anx:[
+      {v:"我心裡多憂多疑，你安慰我，就使我歡樂。",r:"詩篇 94:19"},
+      {v:"你要把你的重擔卸給耶和華，他必撫養你；他永不叫義人動搖。",r:"詩篇 55:22"},
+      {v:"願賜平安的主隨時隨事親自賜給你們平安。願主常與你們同在！",r:"帖撒羅尼迦後書 3:16"}
+    ],
+    sad:[
+      {v:"流淚撒種的，必歡呼收割！",r:"詩篇 126:5"},
+      {v:"我的心哪，你為何憂悶？為何在我裡面煩躁？應當仰望神，因我還要稱讚他；他是我臉上的光采，是我的神。",r:"詩篇 42:11"},
+      {v:"神必擦去他們一切的眼淚；不再有死亡，也不再有悲哀、哭號、疼痛，因為以前的事都過去了。",r:"啟示錄 21:4"}
+    ],
+    lost:[
+      {v:"我要指教你，指示你當行的路；我要定睛在你身上勸戒你。",r:"詩篇 32:8"},
+      {v:"你的話是我腳前的燈，是我路上的光。",r:"詩篇 119:105"},
+      {v:"你或向左或向右，你必聽見後邊有聲音說：這是正路，要行在其間。",r:"以賽亞書 30:21"}
+    ],
+    alone:[
+      {v:"我的父母離棄我，耶和華必收留我。",r:"詩篇 27:10"},
+      {v:"我不撇下你們為孤兒，我必到你們這裡來。",r:"約翰福音 14:18"},
+      {v:"我若展開清晨的翅膀，飛到海極居住，就是在那裡，你的手必引導我，你的右手必扶持我。",r:"詩篇 139:9-10"}
+    ]
+  };
+  function pickClose(moodId,mainRef){
+    var last="";try{last=localStorage.getItem("hbLastClose")||""}catch(e){}
+    var mood=CLOSE_MOOD[moodId]||[];
+    function ok(x){return x.r!==mainRef&&x.r!==last}
+    var a=mood.filter(ok), b=CLOSE_ANY.filter(ok);
+    var pool=(a.length&&(Math.random()<0.65||!b.length))?a:(b.length?b:CLOSE_ANY);
+    var c=pool[Math.floor(Math.random()*pool.length)];
+    try{localStorage.setItem("hbLastClose",c.r)}catch(e){}
+    return c;
   }
 
   var st={step:0,mood:null,situ:null,who:null,last:null};
@@ -374,13 +423,22 @@
       g.appendChild(b)});
     w.appendChild(g);w.appendChild(back(2));show(w,3);
   }
+  /* 記住這支手機抽過哪些卡：同一種心情，沒抽完之前不會重複；抽完才重新計算 */
+  function readSeen(){try{return JSON.parse(localStorage.getItem("hbSeen")||"{}")||{}}catch(e){return {}}}
+  function writeSeen(s){try{localStorage.setItem("hbSeen",JSON.stringify(s))}catch(e){}}
   function pick(){
-    var list=CARDS[st.mood.id],i;
-    do{i=Math.floor(Math.random()*list.length)}while(list.length>1&&st.last===st.mood.id+i);
-    st.last=st.mood.id+i;return list[i];
+    var id=st.mood.id, list=CARDS[id], seen=readSeen(), done=seen[id]||[], pool=[], i;
+    for(i=0;i<list.length;i++){if(done.indexOf(i)<0)pool.push(i)}
+    if(!pool.length){ /* 全部看過了：重新開始，但避開剛剛那一張 */
+      var lastIdx=done.length?done[done.length-1]:-1;
+      done=[];for(i=0;i<list.length;i++){if(i!==lastIdx||list.length===1)pool.push(i)}
+    }
+    var k=pool[Math.floor(Math.random()*pool.length)];
+    done.push(k);seen[id]=done;writeSeen(seen);
+    return list[k];
   }
   function stepResult(){
-    var c=pick(), cl=pickClose(c.r), t=st.who.t, w=el("div");
+    var c=pick(), cl=pickClose(st.mood.id,c.r), t=st.who.t, w=el("div");
     var card=el("article","hb-card");
     card.innerHTML=
       '<span class="hb-tag">給你的恩典祝福</span>'+
@@ -388,6 +446,7 @@
       '<p class="hb-bridge"></p>'+
       '<p class="hb-label">'+ico("heart",16)+'給你的話</p>'+
       '<div class="hb-msgs">'+c.m.split("\n").map(function(p){return '<p class="hb-msg">'+p+'</p>'}).join("")+'</div>'+
+      (st.situ.custom?'':'<p class="hb-label">'+ico(st.situ.ic,16)+'關於你最近的事</p><p class="hb-tip">'+st.situ.tip+'</p>')+
       '<p class="hb-label">'+ico("book",16)+'今天的經文</p>'+
       '<blockquote class="hb-verse"><p class="hb-vt">'+c.v+'</p>'+
       '<span class="hb-ref">'+c.r+' <small>和合本</small></span></blockquote>'+
@@ -404,7 +463,7 @@
     var copyHtml=ico("copy",20)+'<span>複製這段祝福</span>';
     var copy=el("button","hb-btn ghost sm",copyHtml);copy.type="button";
     copy.onclick=function(){
-      var txt="親愛的"+t+"，\n"+bridge+"\n\n"+c.m+"\n\n「"+c.v+"」\n—— "+c.r+"（和合本）\n\n來自台中希望教會 "+SITE_URL;
+      var txt="親愛的"+t+"，\n"+bridge+"\n\n"+c.m+"\n\n"+(st.situ.custom?"":st.situ.tip+"\n\n")+"「"+c.v+"」\n—— "+c.r+"（和合本）\n\n來自台中希望教會 "+SITE_URL;
       function ok(){copy.innerHTML=ico("check",20)+'<span>已複製</span>';setTimeout(function(){copy.innerHTML=copyHtml},1800)}
       function fb(){var ta=document.createElement("textarea");ta.value=txt;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy");ok()}catch(e){copy.innerHTML='<span>請長按卡片複製</span>'}document.body.removeChild(ta)}
       if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(ok,fb)}else fb();
