@@ -28,13 +28,13 @@ const currentPath = Astro.url.pathname;
       </a>
 
       <!-- Desktop Nav -->
-      <nav class="hidden md:flex items-center gap-1">
+      <nav class="hidden lg:flex items-center gap-1">
         {navItems.map((item) => (
           item.children ? (
             <div class="relative group">
               <a
                 href={item.href}
-                class={`px-3 py-2 text-sm font-medium rounded-md transition-colors flex items-center gap-1
+                class={`px-3 py-2 text-sm font-medium rounded-md transition-colors whitespace-nowrap flex items-center gap-1
                   ${currentPath.startsWith(item.href)
                     ? 'text-hope-green bg-hope-green-light'
                     : 'text-gray-700 hover:text-hope-green hover:bg-hope-green-light'}`}
@@ -58,7 +58,7 @@ const currentPath = Astro.url.pathname;
           ) : (
             <a
               href={item.href}
-              class={`px-3 py-2 text-sm font-medium rounded-md transition-colors
+              class={`px-3 py-2 text-sm font-medium rounded-md transition-colors whitespace-nowrap
                 ${currentPath === item.href || (item.href !== '/' && currentPath.startsWith(item.href))
                   ? 'text-hope-green bg-hope-green-light'
                   : 'text-gray-700 hover:text-hope-green hover:bg-hope-green-light'}`}
@@ -67,19 +67,35 @@ const currentPath = Astro.url.pathname;
             </a>
           )
         ))}
+        <a
+          href="/blessing"
+          class="ml-2 inline-flex items-center gap-1.5 px-4 py-2 text-sm font-semibold text-white bg-hope-green rounded-full shadow-sm hover:bg-hope-green-dark transition-colors whitespace-nowrap"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="9" width="16" height="11" rx="1.5" /><path d="M3 9h18M12 9v11" /><path d="M12 9S9 8.5 8.5 6.5 10 4 12 9zm0 0s3-.5 3.5-2.5S14 4 12 9z" /></svg>
+          抽祝福卡
+        </a>
       </nav>
 
-      <!-- Mobile menu button -->
-      <button id="mobile-menu-btn" class="md:hidden p-2 rounded-md text-gray-600 hover:text-hope-green hover:bg-hope-green-light transition-colors" aria-label="開啟選單">
+      <!-- Mobile：抽祝福卡按鈕 + 選單按鈕 -->
+      <div class="lg:hidden flex items-center gap-1">
+      <a
+        href="/blessing"
+        class="inline-flex items-center gap-1.5 px-3.5 py-2 text-sm font-semibold text-white bg-hope-green rounded-full shadow-sm hover:bg-hope-green-dark transition-colors whitespace-nowrap"
+      >
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="9" width="16" height="11" rx="1.5" /><path d="M3 9h18M12 9v11" /><path d="M12 9S9 8.5 8.5 6.5 10 4 12 9zm0 0s3-.5 3.5-2.5S14 4 12 9z" /></svg>
+        抽祝福卡
+      </a>
+      <button id="mobile-menu-btn" class="p-2 rounded-md text-gray-600 hover:text-hope-green hover:bg-hope-green-light transition-colors" aria-label="開啟選單">
         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
         </svg>
       </button>
+      </div>
     </div>
   </div>
 
   <!-- Mobile Nav -->
-  <div id="mobile-menu" class="hidden md:hidden border-t border-gray-100 bg-white">
+  <div id="mobile-menu" class="hidden lg:hidden border-t border-gray-100 bg-white">
     <div class="px-4 py-3 space-y-1">
       {navItems.map((item) => (
         <div>

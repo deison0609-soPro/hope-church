@@ -129,6 +129,104 @@ function formatDate(dateStr: string) {
   </div>
 </BaseLayout>
 
+<script>
+  // 活動回顧：點照片或影片放大；可用左右按鈕、鍵盤 ←/→ 或手機左右滑動切換上一張、下一張；Esc 或點空白處關閉
+  const allItems = document.querySelectorAll<HTMLAnchorElement>('.recap-gallery a.recap-item');
+  if (allItems.length) {
+    const box = document.createElement('div');
+    box.id = 'recap-lightbox';
+    box.innerHTML =
+      '<div class="rl-stage"></div>' +
+      '<button type="button" class="rl-btn rl-close" aria-label="關閉">✕</button>' +
+      '<button type="button" class="rl-btn rl-prev" aria-label="上一張">‹</button>' +
+      '<button type="button" class="rl-btn rl-next" aria-label="下一張">›</button>' +
+      '<div class="rl-count"></div>';
+    document.body.appendChild(box);
+    const stage = box.querySelector('.rl-stage') as HTMLElement;
+    const count = box.querySelector('.rl-count') as HTMLElement;
+
+    let list: HTMLAnchorElement[] = [];
+    let idx = 0;
+
+    // 手機版與電腦版各有一套排版，只取目前看得到的那一套
+    const visibleList = () =>
+      Array.from(allItems).filter((el) => (el as HTMLElement).offsetParent !== null);
+
+    const show = (i: number, autoplay: boolean) => {
+      idx = (i + list.length) % list.length;
+      const a = list[idx];
+      stage.innerHTML = '';
+      if (a.dataset.video) {
+        const v = document.createElement('video');
+        v.src = a.dataset.video;
+        v.controls = true;
+        v.autoplay = autoplay;
+        v.playsInline = true;
+        v.poster = a.querySelector('img')?.getAttribute('src') ?? '';
+        stage.appendChild(v);
+      } else {
+        const img = document.createElement('img');
+        img.src = a.href;
+        img.alt = a.querySelector('img')?.alt ?? '';
+        stage.appendChild(img);
+      }
+      count.textContent = `${idx + 1} / ${list.length}`;
+      // 預先載入前後各一張
+      [idx - 1, idx + 1].forEach((k) => {
+        const n = list[(k + list.length) % list.length];
+        if (n && !n.dataset.video) new Image().src = n.href;
+      });
+    };
+
+    const open = (a: HTMLAnchorElement) => {
+      list = visibleList();
+      box.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      show(Math.max(0, list.indexOf(a)), true);
+    };
+    const close = () => {
+      box.classList.remove('open');
+      stage.querySelectorAll('video').forEach((v) => v.pause());
+      stage.innerHTML = '';
+      document.body.style.overflow = '';
+    };
+    const go = (d: number) => {
+      stage.querySelectorAll('video').forEach((v) => v.pause());
+      show(idx + d, false);
+    };
+
+    allItems.forEach((a) => {
+      a.addEventListener('click', (e) => {
+        e.preventDefault();
+        open(a);
+      });
+    });
+
+    box.querySelector('.rl-close')!.addEventListener('click', close);
+    box.querySelector('.rl-prev')!.addEventListener('click', (e) => { e.stopPropagation(); go(-1); });
+    box.querySelector('.rl-next')!.addEventListener('click', (e) => { e.stopPropagation(); go(1); });
+    // 點到照片以外的空白處關閉
+    box.addEventListener('click', (e) => {
+      const t = e.target as HTMLElement;
+      if (t === box || t === stage) close();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (!box.classList.contains('open')) return;
+      if (e.key === 'Escape') close();
+      else if (e.key === 'ArrowLeft') go(-1);
+      else if (e.key === 'ArrowRight') go(1);
+    });
+    // 手機左右滑動
+    let sx = 0, sy = 0;
+    box.addEventListener('touchstart', (e) => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
+    box.addEventListener('touchend', (e) => {
+      const dx = e.changedTouches[0].clientX - sx;
+      const dy = e.changedTouches[0].clientY - sy;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) go(dx < 0 ? 1 : -1);
+    }, { passive: true });
+  }
+</script>
+
 <style is:global>
   .news-content {
     color: #374151;
@@ -258,5 +356,157 @@ function formatDate(dateStr: string) {
       overflow-x: auto;
       white-space: nowrap;
     }
+  }
+
+  /* 活動回顧：照片與影片混排（每一列剛好填滿，沒有缺口） */
+  .news-content .recap-gallery { margin: 1.75rem 0; }
+  .news-content .recap-mob { display: block; }
+  .news-content .recap-desk { display: none; }
+  @media (min-width: 640px) {
+    .news-content .recap-mob { display: none; }
+    .news-content .recap-desk { display: block; }
+  }
+  .news-content .recap-row {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+    width: 100%;
+  }
+  .news-content .recap-item {
+    position: relative;
+    display: block;
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 0.6rem;
+    background: #f3f4f6;
+    text-decoration: none;
+  }
+  .news-content .recap-item img,
+  .news-content .recap-item video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    border-radius: 0;
+    box-shadow: none;
+    object-fit: cover;
+    display: block;
+  }
+  .news-content .recap-item img { cursor: zoom-in; transition: transform 0.25s; }
+  .news-content a.recap-item:hover img { transform: scale(1.03); }
+  .news-content .recap-vid { background: #000; }
+  .news-content .recap-play {
+    position: absolute;
+    left: 50%; top: 50%;
+    width: 3rem; height: 3rem;
+    margin: -1.5rem 0 0 -1.5rem;
+    border-radius: 9999px;
+    background: rgba(0,0,0,0.55);
+    border: 2px solid #fff;
+    pointer-events: none;
+  }
+  .news-content .recap-play::after {
+    content: '';
+    position: absolute;
+    left: 1.1rem; top: 0.85rem;
+    border-style: solid;
+    border-width: 0.7rem 0 0.7rem 1.05rem;
+    border-color: transparent transparent transparent #fff;
+  }
+  .news-content .recap-cap {
+    position: absolute;
+    left: 0; right: 0; top: 0;
+    padding: 0.4rem 0.6rem;
+    font-size: 0.75rem;
+    line-height: 1.3;
+    color: #fff;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.6), rgba(0,0,0,0));
+    pointer-events: none;
+  }
+  .news-content .recap-cta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.9rem;
+    margin: 2rem 0 1rem;
+  }
+  .news-content .recap-cta a {
+    display: inline-block;
+    min-width: 12rem;
+    padding: 0.85rem 1.75rem;
+    border-radius: 9999px;
+    font-size: 1.05rem;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    transition: transform 0.15s, background 0.15s;
+  }
+  .news-content .recap-cta a:hover { transform: translateY(-2px); }
+  .news-content .recap-cta .recap-cta-line { background: #06C755; color: #fff; }
+  .news-content .recap-cta .recap-cta-line:hover { background: #05a847; color: #fff; }
+  .news-content .recap-cta .recap-cta-card { background: #5BA826; color: #fff; }
+  .news-content .recap-cta .recap-cta-card:hover { background: #3D7318; color: #fff; }
+  #recap-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    display: none;
+    background: rgba(0, 0, 0, 0.92);
+  }
+  #recap-lightbox.open { display: block; }
+  #recap-lightbox .rl-stage {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3.5rem 0.75rem 3rem;
+  }
+  @media (min-width: 640px) {
+    #recap-lightbox .rl-stage { padding: 3.5rem 5rem 3rem; }
+  }
+  #recap-lightbox .rl-stage img,
+  #recap-lightbox .rl-stage video {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    margin: 0;
+    border-radius: 0.5rem;
+    box-shadow: none;
+    background: #000;
+  }
+  #recap-lightbox .rl-btn {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border: 0;
+    border-radius: 9999px;
+    background: rgba(255, 255, 255, 0.18);
+    color: #fff;
+    font-size: 1.6rem;
+    line-height: 1;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  #recap-lightbox .rl-btn:hover { background: rgba(255, 255, 255, 0.32); }
+  #recap-lightbox .rl-close { top: 0.75rem; right: 0.75rem; font-size: 1.2rem; }
+  #recap-lightbox .rl-prev { left: 0.5rem; top: 50%; margin-top: -1.375rem; }
+  #recap-lightbox .rl-next { right: 0.5rem; top: 50%; margin-top: -1.375rem; }
+  @media (min-width: 640px) {
+    #recap-lightbox .rl-prev { left: 1.25rem; }
+    #recap-lightbox .rl-next { right: 1.25rem; }
+  }
+  #recap-lightbox .rl-count {
+    position: absolute;
+    left: 0; right: 0; bottom: 0.9rem;
+    text-align: center;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.8);
+    pointer-events: none;
   }
 </style>
