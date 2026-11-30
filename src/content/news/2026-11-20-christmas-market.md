@@ -1,7 +1,7 @@
 ---
 title: 2026聖誕好好玩親子市集
 date: "2026-12-01"
-description: 12 月 13 日（日）上午 9:30–11:30，綠園道廣場，免費參加！先加入 LINE@，出示好友畫面就能領價值 200 元的玩樂券，闖關完成領摸彩券抽大小獎（禮品總價值近萬元），小朋友再送吹泡泡瓶，還能抽一張祝福小卡。
+description: 12 月 13 日（日）上午 9:30–11:30，綠園道廣場，免費參加！先加入 LINE@，出示好友畫面就能領價值 200 元的玩樂券，闖關完成領摸彩券抽大小獎（禮品總價值近萬元），凡來參加的小朋友都送吹泡泡瓶，還能抽一張祝福小卡。
 cover: /images/news/christmas-2026/dm-square.jpg
 ---
 
@@ -18,7 +18,7 @@ cover: /images/news/christmas-2026/dm-square.jpg
 <div class="xmas-cards">
 <div class="xmas-card xmas-card-red"><div class="xmas-card-top">價值 200 元</div><div class="xmas-card-title">🎟️ 玩樂券</div><p>出示 LINE@ 好友畫面，就能領到當天所有趣味攤位的玩樂券，每個攤位都能玩。</p></div>
 <div class="xmas-card xmas-card-green"><div class="xmas-card-top">禮品總價值近萬元</div><div class="xmas-card-title">🎫 闖關完成領摸彩券</div><p>全部闖關完成，到櫃檯領摸彩券，多項大小獎等你抽。摸彩券數量有限，送完為止。</p></div>
-<div class="xmas-card xmas-card-gold"><div class="xmas-card-top">小朋友加碼</div><div class="xmas-card-title">🫧 吹泡泡瓶</div><p>小朋友當天領玩樂券時，再送一支吹泡泡瓶，玩一整個早上。</p></div>
+<div class="xmas-card xmas-card-gold"><div class="xmas-card-top">小朋友加碼</div><div class="xmas-card-title">🫧 吹泡泡瓶</div><p>凡來參加的小朋友，都可以領一支吹泡泡瓶，玩一整個早上。</p></div>
 <div class="xmas-card xmas-card-blue"><div class="xmas-card-top">牧師、師母為你禱告</div><div class="xmas-card-title">💌 抽祝福小卡</div><p>加入 LINE@ 後，寫下心情、抽一張祝福小卡，牧師和師母會針對這張小卡為你禱告。</p></div>
 </div>
 
@@ -67,7 +67,7 @@ cover: /images/news/christmas-2026/dm-square.jpg
 ## 🧭 四步驟，輕鬆玩
 
 1. **現在先加入希望教會 LINE@**（上方按鈕或下方 QR Code）
-2. **12/13 當天**，出示 LINE@ 好友畫面，領取玩樂券，小朋友再領一支吹泡泡瓶
+2. **12/13 當天**，出示 LINE@ 好友畫面，領取玩樂券，凡來參加的小朋友，都可以再領一支吹泡泡瓶
 3. **逛攤位、闖關**，全部完成後，到櫃檯領摸彩券參加抽獎（摸彩券數量有限，送完為止）
 4. **到牧師、師母的禱告攤位**，寫下現在的心情，抽一張祝福小卡，讓牧師和師母為你禱告
 
