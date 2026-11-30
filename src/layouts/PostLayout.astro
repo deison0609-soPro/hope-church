@@ -447,6 +447,55 @@ function formatDate(dateStr: string) {
   .news-content .recap-cta .recap-cta-line:hover { background: #05a847; color: #fff; }
   .news-content .recap-cta .recap-cta-card { background: #5BA826; color: #fff; }
   .news-content .recap-cta .recap-cta-card:hover { background: #3D7318; color: #fff; }
+  /* 聖誕市集：福利卡片與攤位標籤 */
+  .news-content .xmas-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+    margin: 1.75rem 0;
+  }
+  @media (min-width: 640px) {
+    .news-content .xmas-cards { grid-template-columns: repeat(3, 1fr); }
+  }
+  .news-content .xmas-card {
+    border-radius: 1rem;
+    padding: 1.1rem 1.1rem 1.2rem;
+    color: #fff;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.10);
+  }
+  .news-content .xmas-card p { margin: 0.5rem 0 0; font-size: 0.95rem; line-height: 1.6; color: #fff; }
+  .news-content .xmas-card-top {
+    display: inline-block;
+    padding: 0.15rem 0.8rem;
+    border-radius: 9999px;
+    background: rgba(255,255,255,0.22);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+  }
+  .news-content .xmas-card-title { margin-top: 0.5rem; font-size: 1.35rem; font-weight: 800; }
+  .news-content .xmas-card-red { background: #C8372D; }
+  .news-content .xmas-card-green { background: #1F6B45; }
+  .news-content .xmas-card-gold { background: #D9A02B; }
+  .news-content .xmas-stalls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.6rem;
+    margin: 1.5rem 0;
+  }
+  .news-content .xmas-stall {
+    padding: 0.5rem 1rem;
+    border-radius: 0.75rem;
+    color: #fff;
+    font-weight: 700;
+    font-size: 1rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.12);
+  }
+  .news-content .xmas-stall-red { background: #C8372D; }
+  .news-content .xmas-stall-green { background: #1F6B45; }
+  .news-content .xmas-stall-gold { background: #D9A02B; }
   #recap-lightbox {
     position: fixed;
     inset: 0;
