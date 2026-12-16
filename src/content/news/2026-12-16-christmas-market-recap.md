@@ -163,10 +163,6 @@ cover: /images/news/christmas-market-recap-2026/p094.jpg
 <div class="recap-row" style="aspect-ratio:2.0000"><a href="/images/news/christmas-market-recap-2026/p067.jpg" class="recap-item" style="flex:0.6667 1 0"><img src="/images/news/christmas-market-recap-2026/p067.jpg" alt="闖關時間・跑跑跳跳" loading="lazy" /></a><a href="/images/news/christmas-market-recap-2026/p068.jpg" class="recap-item" style="flex:0.6667 1 0"><img src="/images/news/christmas-market-recap-2026/p068.jpg" alt="闖關時間・跑跑跳跳" loading="lazy" /></a><a href="/images/news/christmas-market-recap-2026/p069.jpg" class="recap-item" style="flex:0.6667 1 0"><img src="/images/news/christmas-market-recap-2026/p069.jpg" alt="闖關時間・跑跑跳跳" loading="lazy" /></a></div>
 </div>
 
-## 🍿 爆米花點心
-
-闖關闖累了，還有一杯一杯的爆米花可以吃，戴著麋鹿髮箍的大哥哥大姊姊分給大家。
-
 ## 👶 市集裡的小朋友
 
 市集裡的小朋友們，有的戴上藍色爆炸頭假髮，有的舉著充氣的加油手，有的在爸爸懷裡東看西看。
