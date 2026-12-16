@@ -45,7 +45,7 @@ function formatDate(dateStr: string) {
 
       <!-- 封面圖 -->
       {cover && (
-        <div class="mb-10 rounded-2xl overflow-hidden shadow-lg">
+        <div id="post-cover" class="mb-10 rounded-2xl overflow-hidden shadow-lg">
           <img src={cover} alt={title} class="w-full h-auto" />
         </div>
       )}
@@ -201,6 +201,18 @@ function formatDate(dateStr: string) {
         open(a);
       });
     });
+
+    // 封面圖若也在相簿裡（同一個檔案），點封面就從那張開始放大
+    const coverImg = document.querySelector<HTMLImageElement>('#post-cover img');
+    const coverItem = () =>
+      coverImg ? visibleList().find((a) => a.getAttribute('href') === coverImg.getAttribute('src')) : undefined;
+    if (coverImg && coverItem()) {
+      coverImg.style.cursor = 'zoom-in';
+      coverImg.addEventListener('click', () => {
+        const a = coverItem();
+        if (a) open(a);
+      });
+    }
 
     box.querySelector('.rl-close')!.addEventListener('click', close);
     box.querySelector('.rl-prev')!.addEventListener('click', (e) => { e.stopPropagation(); go(-1); });

@@ -2,7 +2,7 @@
 title: 2026聖誕好好玩親子市集精彩回顧
 date: "2026-12-16"
 description: 12 月 13 日（日）上午，綠園道廣場的聖誕好好玩親子市集圓滿完成！十二個攤位、闖關、手作、帶動唱、摸彩，164 張照片帶你回顧這個熱鬧的聖誕早晨。
-cover: /images/news/christmas-market-recap-2026/cover.jpg
+cover: /images/news/christmas-market-recap-2026/p158.jpg
 ---
 
 12 月 13 日星期天早上，工學北路＋德富路的綠園道廣場，一頂頂紅色、藍色的帳篷搭起來，聖誕旗幟掛滿攤位。爸爸媽媽牽著孩子、阿公阿嬤推著嬰兒車，一攤一攤玩下去，從 9:30 熱鬧到將近中午的大合照。
@@ -13,7 +13,11 @@ cover: /images/news/christmas-market-recap-2026/cover.jpg
 
 ## 🎄 綠園道上，十二個攤位一字排開
 
-一早，十二個攤位就準備好了。來的朋友先到服務台，出示 LINE@ 好友畫面領玩樂券，小朋友再領一支吹泡泡瓶，就可以開始闖關。
+一早，六個小組各自搭好兩個攤位，旗幟、海報、關卡道具一一就位。
+
+當天的玩法很簡單：先到服務台，出示 LINE@ 好友畫面領玩樂券，就可以開始一攤一攤闖關。全部闖完關、填好問卷，就能領摸彩券，小朋友還能再領一支吹泡泡瓶，最後大家一起抽大獎。
+
+服務台的小幫手們戴著麋鹿髮箍，從一開始就忙著幫大家登記、發玩樂券、回答「下一攤在哪裡」。
 
 <div class="recap-gallery recap-desk">
 <div class="recap-row" style="aspect-ratio:3.4149"><a href="/images/news/christmas-market-recap-2026/p001.jpg" class="recap-item" style="flex:0.7507 1 0"><img src="/images/news/christmas-market-recap-2026/p001.jpg" alt="愛在一7三次方的攤位，孩子們排隊等著闖關" loading="lazy" /></a><a href="/images/news/christmas-market-recap-2026/p002.jpg" class="recap-item" style="flex:1.3321 1 0"><img src="/images/news/christmas-market-recap-2026/p002.jpg" alt="綠園道上，一頂頂紅藍帳篷的攤位" loading="lazy" /></a><a href="/images/news/christmas-market-recap-2026/p003.jpg" class="recap-item" style="flex:1.3321 1 0"><img src="/images/news/christmas-market-recap-2026/p003.jpg" alt="聖誕好好玩親子市集・攤位一字排開" loading="lazy" /></a></div>
@@ -33,7 +37,9 @@ cover: /images/news/christmas-market-recap-2026/cover.jpg
 
 ## 🎤 聖誕愛樂，一起唱聖誕歌
 
-活動一開始，聖誕愛樂的攤位拿起麥克風，帶大家一起唱聖誕歌，整個廣場一下子就熱鬧起來。
+士倚小組的聖誕愛樂，是整個市集的背景音樂。從開場就拿起麥克風，帶大家唱熟悉的聖誕歌，有人停下來跟著哼，有人一邊闖關一邊打拍子。
+
+整個早上，綠園道上一直有聖誕歌聲，市集的氣氛就是這樣被唱出來的。
 
 <div class="recap-gallery recap-desk">
 <div class="recap-row" style="aspect-ratio:4.5014"><a href="/images/news/christmas-market-recap-2026/p013.jpg" class="recap-item" style="flex:1.5000 1 0"><img src="/images/news/christmas-market-recap-2026/p013.jpg" alt="聖誕愛樂攤位，拿著麥克風帶大家唱聖誕歌" loading="lazy" /></a><a href="/images/news/christmas-market-recap-2026/p014.jpg" class="recap-item" style="flex:1.5000 1 0"><img src="/images/news/christmas-market-recap-2026/p014.jpg" alt="聖誕愛樂，一邊唱一邊舉手歡呼" loading="lazy" /></a><a href="/images/news/christmas-market-recap-2026/p015.jpg" class="recap-item" style="flex:0.7507 1 0"><img src="/images/news/christmas-market-recap-2026/p015.jpg" alt="聖誕愛樂・開場帶大家一起唱" loading="lazy" /></a><a href="/images/news/christmas-market-recap-2026/p016.jpg" class="recap-item" style="flex:0.7507 1 0"><img src="/images/news/christmas-market-recap-2026/p016.jpg" alt="聖誕愛樂・開場帶大家一起唱" loading="lazy" /></a></div>
@@ -45,7 +51,9 @@ cover: /images/news/christmas-market-recap-2026/cover.jpg
 
 ## 🎯 幸福滾滾來
 
-把球放下去，看它一路滾、一路彈，最後掉進哪一格？大人小孩都蹲在旁邊盯著看，掉進好格子的那一刻，歡呼聲最大。
+同樣是士倚小組的攤位。斜斜的木板上鋪著紅心桌布，排滿一個個彩色紙杯，把球從上面放下去，看它一路滾、一路彈，最後掉進哪一個杯子。
+
+球怎麼滾，誰也說不準，所以每一次放手都很緊張。大人小孩都蹲在旁邊盯著看，掉進杯子的那一刻，歡呼聲最大。就像幸福，有時候不是算出來的，是滾著滾著就來了。
 
 <div class="recap-gallery recap-desk">
 <div class="recap-row" style="aspect-ratio:3.5828"><a href="/images/news/christmas-market-recap-2026/p017.jpg" class="recap-item" style="flex:1.3321 1 0"><img src="/images/news/christmas-market-recap-2026/p017.jpg" alt="幸福滾滾來的彈珠台" loading="lazy" /></a><a href="/images/news/christmas-market-recap-2026/p018.jpg" class="recap-item" style="flex:0.7507 1 0"><img src="/images/news/christmas-market-recap-2026/p018.jpg" alt="幸福滾滾來・孩子們專心闖關" loading="lazy" /></a><a href="/images/news/christmas-market-recap-2026/p019.jpg" class="recap-item" style="flex:1.5000 1 0"><img src="/images/news/christmas-market-recap-2026/p019.jpg" alt="幸福滾滾來・孩子們專心闖關" loading="lazy" /></a></div>
@@ -64,7 +72,9 @@ cover: /images/news/christmas-market-recap-2026/cover.jpg
 
 ## 🧩 愛在一7三次方
 
-巧拼圍成的關卡前，大家排隊一個接一個挑戰，成功的時候，舉起手來跟大家分享。
+主豪小組的攤位，用粉紅、粉藍和木紋的巧拼圍出一個個方塊關卡。孩子們排隊一個接一個挑戰，有的拿著道具瞄準，有的在旁邊幫忙出主意。
+
+這一攤人潮一直沒斷過，連吹泡泡的泡泡都飄過來湊熱鬧。成功的時候，大家一起舉手歡呼，旁邊排隊的人也跟著拍手。
 
 <div class="recap-gallery recap-desk">
 <div class="recap-row" style="aspect-ratio:3.0014"><a href="/images/news/christmas-market-recap-2026/p030.jpg" class="recap-item" style="flex:0.7507 1 0"><img src="/images/news/christmas-market-recap-2026/p030.jpg" alt="愛在一7三次方・大家一起挑戰" loading="lazy" /></a><a href="/images/news/christmas-market-recap-2026/p031.jpg" class="recap-item" style="flex:0.7507 1 0"><img src="/images/news/christmas-market-recap-2026/p031.jpg" alt="愛在一7三次方・大家一起挑戰" loading="lazy" /></a><a href="/images/news/christmas-market-recap-2026/p032.jpg" class="recap-item" style="flex:1.5000 1 0"><img src="/images/news/christmas-market-recap-2026/p032.jpg" alt="愛在一7三次方・大家一起挑戰" loading="lazy" /></a></div>
@@ -89,7 +99,11 @@ cover: /images/news/christmas-market-recap-2026/cover.jpg
 
 ## 🦌 愛拚才會贏、愛在扭扭樂
 
-一片拼圖、一份情，家裡每個人都很重要，缺一不可才完整。旁邊的扭扭樂，用扭扭棒扭出聖誕麋鹿和花圈，孩子們做得很專心，完成的作品可以帶回家。
+德松小組的兩個攤位，一個動腦、一個動手。
+
+愛拚才會贏是拼圖關卡：一片拼圖，一份情，家裡每個人都很重要，缺了誰都拼不完整。孩子們低頭找每一片的位置，爸爸媽媽在旁邊忍不住也伸手幫忙。
+
+愛在扭扭樂是手作關卡：彩色扭扭棒在大家手中扭一扭、彎一彎，變成戴紅鼻子的聖誕麋鹿和小小的聖誕花圈。孩子們做得很專心，完成的作品可以直接帶回家，掛在聖誕樹上。
 
 <div class="recap-gallery recap-desk">
 <div class="recap-row" style="aspect-ratio:3.4149"><a href="/images/news/christmas-market-recap-2026/p047.jpg" class="recap-item" style="flex:1.3321 1 0"><img src="/images/news/christmas-market-recap-2026/p047.jpg" alt="愛拚才會贏、愛在扭扭樂・拼圖與扭扭棒手作" loading="lazy" /></a><a href="/images/news/christmas-market-recap-2026/p048.jpg" class="recap-item" style="flex:1.3321 1 0"><img src="/images/news/christmas-market-recap-2026/p048.jpg" alt="愛拚才會贏與愛在扭扭樂的關卡說明" loading="lazy" /></a><a href="/images/news/christmas-market-recap-2026/p049.jpg" class="recap-item" style="flex:0.7507 1 0"><img src="/images/news/christmas-market-recap-2026/p049.jpg" alt="愛拚才會贏、愛在扭扭樂・拼圖與扭扭棒手作" loading="lazy" /></a></div>
@@ -114,7 +128,9 @@ cover: /images/news/christmas-market-recap-2026/cover.jpg
 
 ## 🪨 石在有夠愛
 
-一顆顆平凡的石頭，畫上表情、戴上毛線帽，就變成獨一無二的聖誕小禮物。
+政億小組的攤位。一顆顆平凡的石頭，畫上眼睛、嘴巴、腮紅，再戴上毛線織的小帽子，就變成表情各不相同的石頭寶寶。
+
+攤位上擺著示範作品，有戴聖誕帽的、戴墨鏡的、戴黃色毛帽的，孩子們拿起彩色筆，認真設計自己那一顆。每一顆都是獨一無二的，就像每一個人在神眼中都是寶貝。
 
 <div class="recap-gallery recap-desk">
 <div class="recap-row" style="aspect-ratio:2.8321"><a href="/images/news/christmas-market-recap-2026/p067.jpg" class="recap-item" style="flex:1.3321 1 0"><img src="/images/news/christmas-market-recap-2026/p067.jpg" alt="石在有夠愛的彩繪石頭作品" loading="lazy" /></a><a href="/images/news/christmas-market-recap-2026/p068.jpg" class="recap-item" style="flex:1.5000 1 0"><img src="/images/news/christmas-market-recap-2026/p068.jpg" alt="彩繪石頭戴上毛線帽，變成一顆顆可愛的小石頭" loading="lazy" /></a></div>
@@ -130,7 +146,13 @@ cover: /images/news/christmas-market-recap-2026/cover.jpg
 
 ## 👵 柯哥小組：愛踢進門、萬有引力愛
 
-柯哥小組的兩個攤位在室內，由戴著聖誕帽的長輩們帶關。愛踢進門，要把球沿著地板踢過去；萬有引力愛，腰上綁著繩子，蹲低身子、對準地上的瓶子，比的是耐心和穩定。孩子玩得認真，長輩們在旁邊看得比誰都開心。
+柯哥小組的兩個攤位在室內，由戴著聖誕帽、穿著圍裙的長輩們帶關。
+
+愛踢進門，地上貼著一顆顆彩色星星和一條藍色跑道，要把球沿著地板踢過去，看能不能踢進門。力氣太大會衝過頭，太小又到不了，孩子們一次一次調整，長輩們在旁邊喊加油。
+
+萬有引力愛，腰上綁著繩子，繩子下面吊著東西，要慢慢蹲低身子，對準地上的瓶子放進去。這一關急不得，比的是耐心和穩定。
+
+孩子玩得認真，長輩們看得比誰都開心，整間教室都是笑聲。
 
 <div class="recap-gallery recap-desk">
 <div class="recap-row" style="aspect-ratio:3.0000"><a href="/images/news/christmas-market-recap-2026/p074.jpg" class="recap-item" style="flex:0.7500 1 0"><img src="/images/news/christmas-market-recap-2026/p074.jpg" alt="小女孩在愛踢進門，準備把球踢出去" loading="lazy" /></a><a href="/images/news/christmas-market-recap-2026/p075.jpg" class="recap-item" style="flex:0.7500 1 0"><img src="/images/news/christmas-market-recap-2026/p075.jpg" alt="球沿著地板滾過去，長輩們在旁邊看" loading="lazy" /></a><a href="/images/news/christmas-market-recap-2026/p076.jpg" class="recap-item" style="flex:0.7500 1 0"><img src="/images/news/christmas-market-recap-2026/p076.jpg" alt="長輩彎下腰，把球踢向地上的星星" loading="lazy" /></a><a href="/images/news/christmas-market-recap-2026/p077.jpg" class="recap-item" style="flex:0.7500 1 0"><img src="/images/news/christmas-market-recap-2026/p077.jpg" alt="愛踢進門，大家圍著看球滾到哪裡" loading="lazy" /></a></div>
@@ -148,7 +170,9 @@ cover: /images/news/christmas-market-recap-2026/cover.jpg
 
 ## 🏃 跑跑跳跳，闖關去
 
-轉陀螺、伸手接住從天而降的棒子、在板凳之間過關，每一關都讓孩子跑得滿頭大汗，也笑得很開心。
+聖閔小組的攤位，有轉陀螺的愛的陀螺轉圈圈，也有要伸手接住從上面掉下來的棒子的關卡。棒子什麼時候掉、從哪裡掉，都要眼明手快，孩子們蹲低、張手、盯緊，接到的那一刻笑得最大聲。
+
+還有在一張張紅色板凳之間過關的挑戰，要小心翼翼地拿著棒子穿過去，大人小孩都玩得滿頭大汗。
 
 <div class="recap-gallery recap-desk">
 <div class="recap-row" style="aspect-ratio:3.0000"><a href="/images/news/christmas-market-recap-2026/p086.jpg" class="recap-item" style="flex:1.5000 1 0"><img src="/images/news/christmas-market-recap-2026/p086.jpg" alt="闖關時間・跑跑跳跳" loading="lazy" /></a><a href="/images/news/christmas-market-recap-2026/p087.jpg" class="recap-item" style="flex:1.5000 1 0"><img src="/images/news/christmas-market-recap-2026/p087.jpg" alt="闖關時間・跑跑跳跳" loading="lazy" /></a></div>
@@ -174,7 +198,7 @@ cover: /images/news/christmas-market-recap-2026/cover.jpg
 
 ## 🍿 現爆爆米花
 
-鍋子一熱，爆米花一顆顆爆開，香味飄滿整個廣場，排隊等的人沒有斷過。
+鍋子一熱，玉米粒一顆顆爆開，香味飄滿整個廣場。戴著麋鹿髮箍的大哥哥大姊姊一鍋接一鍋地爆，排隊的人沒有斷過，闖關闖累了，來一把剛爆好的爆米花剛剛好。
 
 <div class="recap-gallery recap-desk">
 <div class="recap-row" style="aspect-ratio:2.6642"><a href="/images/news/christmas-market-recap-2026/p111.jpg" class="recap-item" style="flex:1.3321 1 0"><img src="/images/news/christmas-market-recap-2026/p111.jpg" alt="戴著麋鹿髮箍的大哥哥現場爆米花" loading="lazy" /></a><a href="/images/news/christmas-market-recap-2026/p112.jpg" class="recap-item" style="flex:1.3321 1 0"><img src="/images/news/christmas-market-recap-2026/p112.jpg" alt="現場現爆的爆米花" loading="lazy" /></a></div>
@@ -190,7 +214,7 @@ cover: /images/news/christmas-market-recap-2026/cover.jpg
 
 ## 👶 今天最可愛的來賓
 
-市集裡年紀最小的朋友們，有的坐在推車裡好奇地東看西看，有的拿著戰利品笑得合不攏嘴。
+市集裡年紀最小的朋友們，有的坐在推車裡好奇地東看西看，有的抱著水壺喝水，有的拿著闖關得到的小禮物，笑得合不攏嘴。
 
 <div class="recap-gallery recap-desk">
 <div class="recap-row" style="aspect-ratio:3.5000"><a href="/images/news/christmas-market-recap-2026/p119.jpg" class="recap-item" style="flex:1.5000 1 0"><img src="/images/news/christmas-market-recap-2026/p119.jpg" alt="坐在推車裡的小寶寶，好奇看著鏡頭" loading="lazy" /></a><a href="/images/news/christmas-market-recap-2026/p120.jpg" class="recap-item" style="flex:0.6667 1 0"><img src="/images/news/christmas-market-recap-2026/p120.jpg" alt="小寶寶抱著水壺喝水" loading="lazy" /></a><a href="/images/news/christmas-market-recap-2026/p121.jpg" class="recap-item" style="flex:0.6667 1 0"><img src="/images/news/christmas-market-recap-2026/p121.jpg" alt="市集裡最可愛的來賓" loading="lazy" /></a><a href="/images/news/christmas-market-recap-2026/p122.jpg" class="recap-item" style="flex:0.6667 1 0"><img src="/images/news/christmas-market-recap-2026/p122.jpg" alt="市集裡最可愛的來賓" loading="lazy" /></a></div>
@@ -204,7 +228,7 @@ cover: /images/news/christmas-market-recap-2026/cover.jpg
 
 ## 💃 小朋友帶動唱
 
-接近中午，小朋友們站到前面，帶著大家一起唱、一起跳。動作不一定整齊，但每一張臉都很投入。
+接近中午，小朋友們站到前面，帶著大家一起唱、一起跳。動作不一定整齊，有人比手勢、有人轉圈圈，但每一張臉都很投入，台下的爸爸媽媽也拿起手機一直拍。
 
 <div class="recap-gallery recap-desk">
 <div class="recap-row" style="aspect-ratio:3.0000"><a href="/images/news/christmas-market-recap-2026/p128.jpg" class="recap-item" style="flex:1.5000 1 0"><img src="/images/news/christmas-market-recap-2026/p128.jpg" alt="小朋友上台帶動唱" loading="lazy" /></a><a href="/images/news/christmas-market-recap-2026/p129.jpg" class="recap-item" style="flex:1.5000 1 0"><img src="/images/news/christmas-market-recap-2026/p129.jpg" alt="小朋友上台帶動唱" loading="lazy" /></a></div>
@@ -226,7 +250,9 @@ cover: /images/news/christmas-market-recap-2026/cover.jpg
 
 ## 🎁 摸彩時間
 
-闖關完成的朋友拿著摸彩券，等著聽自己的號碼。抽到的上台領獎，有紅包、有大禮，台下一起鼓掌。
+最後是大家最期待的摸彩。闖完關、填好問卷的朋友，手上都拿著摸彩券，等著聽自己的號碼。
+
+一個一個號碼抽出來，抽到的人上台領獎，有紅包、有大禮，有全家一起上台的，也有小朋友自己捧著獎品的。沒抽到的人也一起鼓掌，一起開心。
 
 <div class="recap-gallery recap-desk">
 <div class="recap-row" style="aspect-ratio:3.0000"><a href="/images/news/christmas-market-recap-2026/p143.jpg" class="recap-item" style="flex:1.5000 1 0"><img src="/images/news/christmas-market-recap-2026/p143.jpg" alt="摸彩時間・得獎的朋友們" loading="lazy" /></a><a href="/images/news/christmas-market-recap-2026/p144.jpg" class="recap-item" style="flex:1.5000 1 0"><img src="/images/news/christmas-market-recap-2026/p144.jpg" alt="抽到大獎的朋友抱著獎品開心合照" loading="lazy" /></a></div>
